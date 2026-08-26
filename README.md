@@ -22,9 +22,9 @@ role: Aspiring Backend & AI Engineer
 education: B.Tech in Information Technology
 college: Chaudhary Charan Singh University, Meerut
 team:
-  - Technical Progress Head and Backend & AI Developer @ Team StackVolt
+  - Technical Progress Head and Backend & AI Developer @StackVolt
 current_focus:
-  - Python, Django, PyTorch, NumPy, TensorFlow
+  - Python, Django, NumPy, Pandas, PyTorch TensorFlow
   - DSA with Python
   - Responsive Web Projects
   - Git / GitHub workflows
