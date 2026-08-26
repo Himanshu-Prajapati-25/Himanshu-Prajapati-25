@@ -17,12 +17,12 @@
 ## 🧭 About Me
 
 ```yaml
-name: Himanshu Prajapati
-role: Aspiring Backend & AI Engineer
-education: B.Tech in Information Technology
-college: Chaudhary Charan Singh University, Meerut
+Name: Himanshu Prajapati
+Eole: Aspiring Backend & AI Engineer
+Education: B.Tech in Information Technology
+College: Chaudhary Charan Singh University, Meerut
 Team & Role:
-  - Backend & AI Developer @ StackVolt
+  - Backend & AI Engineer @ StackVolt
 current_focus:
   - Python, Django, NumPy, Pandas, PyTorch, TensorFlow
   - DSA with Python
