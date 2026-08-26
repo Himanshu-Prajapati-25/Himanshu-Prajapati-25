@@ -18,7 +18,7 @@
 
 ```yaml
 Name: Himanshu Prajapati
-Eole: Aspiring Backend & AI Engineer
+Role: Aspiring Backend & AI Engineer
 Education: B.Tech in Information Technology
 College: Chaudhary Charan Singh University, Meerut
 Team & Role:
