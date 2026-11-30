@@ -87,15 +87,6 @@ philosophy: "Continuous learning, clean code, and growth through collaboration."
 ![LLM](https://img.shields.io/badge/-LLM-10B981?style=flat-square)
 ![GenAI](https://img.shields.io/badge/-Gen%20AI-8B5CF6?style=flat-square)
 
-## 🚀 Featured Project
-
-### AITELLION
-
-AI-powered business management platform for Indian MSMEs — CRM, sales, inventory, HR, finance & invoicing under a single conversational AI interface.
-
-**Team StackVolt · Hackathon 🏆 Builders**
-
-
 ## 📊 GitHub Stats
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=Himanshu-Prajapati-25&theme=tokyonight&hide_border=true&background=1e1b2e&ring=be185d&fire=be185d&starting_year=2026)
